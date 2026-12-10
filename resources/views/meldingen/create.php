@@ -43,6 +43,12 @@
                 <label for="melder">Naam melder:</label>
                 <input type="text" name="melder" id="melder" class="form-input" required>
             </div>
+                <div class="form-group">
+                <label for="prio">Prioriteit:</label>
+                <input type="checkbox" name="prio" id="prio" class="form-input" required>
+            </div>
+
+
             <div class="form-group">
                 <label for="overige_info">Extra informatie:</label>
                 <textarea name="overige_info" id="overige_info" class="form-input" rows="4"></textarea>

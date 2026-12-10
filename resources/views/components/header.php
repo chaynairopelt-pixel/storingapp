@@ -8,7 +8,7 @@
             <a href="<?php echo $base_url; ?>/resources/views/meldingen/index.php">Meldingen</a>
         </nav>
         <div>
-            <a href="#" style="color: lightgrey;">Inloggen</a>
+            <a href="<?php echo $base_url; ?>/login.php" style="color: lightgrey;">Inloggen</a>
         </div>
     </div>
 </header>
